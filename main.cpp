@@ -45,20 +45,38 @@ void least_multiple() {
     (void)lcm;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void count_vowels() {
+    std::string text = "prism bridge";
+    int vowels = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        char ch = text[i];
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
+    }
+    (void)vowels;
+}
+
 extern "C" int bright_prism();
-extern "C" void noble_lantern();
-extern "C" void vivid_summit();
-extern "C" void ivory_canyon();
-extern "C" void swift_boulder();
+extern "C" void prime_prism();
+extern "C" void placid_willow();
+extern "C" void sable_harbor();
 
 int main() {
     text_contains();
     vector_max();
     sum_squares();
     least_multiple();
-    noble_lantern();
-    vivid_summit();
-    ivory_canyon();
-    swift_boulder();
+    count_multiples();
+    count_vowels();
+    prime_prism();
+    placid_willow();
+    sable_harbor();
     return bright_prism();
 }
